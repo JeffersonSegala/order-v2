@@ -6,6 +6,9 @@ import WatchList from './Components/WatchList/WatchList';
 import { OrderProvider } from './contexts/OrderContext';
 
 function App() {
+  const showOnlyOnlineMembers =
+    new URLSearchParams(window.location.search).get('view') === 'online-members';
+
   return (
     <OrderProvider>
       <div className="App">
@@ -15,9 +18,11 @@ function App() {
           <div>
             <OnlineMembers />
           </div>
-          <div>
-            <WatchList />
-          </div>
+          {!showOnlyOnlineMembers && (
+            <div>
+              <WatchList />
+            </div>
+          )}
         </div>
 
         <div className='windowsContainer'>
