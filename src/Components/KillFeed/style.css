@@ -1,0 +1,72 @@
+.killfeed {
+  display: grid;
+  gap: 0.35rem;
+  width: 100%;
+}
+
+.killfeed__entry {
+  align-items: flex-start;
+  display: flex;
+  gap: 0.45rem;
+  background: rgba(5, 17, 34, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-left: 2px solid #783535;
+  border-radius: 3px;
+  font-size: 0.95em;
+  padding: 0.45rem 0.55rem;
+}
+
+.killfeed__icon {
+  flex: 0 0 11px;
+  height: 11px;
+  margin-top: 0.3rem;
+  width: 11px;
+}
+
+.killfeed__content {
+  min-width: 0;
+}
+
+.killfeed__header {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.55rem;
+}
+
+.killfeed .killfeed__victim {
+  color: #e05b5b;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.killfeed__date {
+  color: #949494;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+.killfeed__details {
+  font-weight: 400;
+  line-height: 1.35;
+  margin: 0.12rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+.killfeed a {
+  color: lightgray;
+}
+
+.killfeed a:hover {
+  color: white;
+}
+
+.killfeed__error {
+  color: #ffb4a9;
+  font-weight: 400;
+}
+
+.killfeed__empty {
+  color: #949494;
+  font-weight: 400;
+}

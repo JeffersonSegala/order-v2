@@ -3,6 +3,7 @@ import './style.css';
 import Window from '../Window/Window';
 import Player from '../Player/Player';
 import { useOrder } from '../../contexts/OrderContext';
+import { useOrderDocumentTitle } from '../../contexts/useOrderDocumentTitle';
 
 interface OnlineMembersProps {
 }
@@ -17,6 +18,7 @@ function sharingMaxLevel(level: number) {
 
 const OnlineMembers: React.FC<OnlineMembersProps> = () => {
     const { members } = useOrder();
+    useOrderDocumentTitle();
 
     const onlineMembers = () => {
         return members?.filter(member => member.status === 'online');

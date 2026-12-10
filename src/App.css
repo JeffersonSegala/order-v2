@@ -73,6 +73,16 @@
   flex-wrap: wrap;
 }
 
+.windowsContainer--stacked {
+  align-items: center;
+  flex-direction: column;
+}
+
+.windowsContainer--stacked > div {
+  max-width: 100%;
+  width: fit-content;
+}
+
 .featuredVideo {
   display: block;
   max-width: 100%;
