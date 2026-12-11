@@ -16,6 +16,10 @@ const HOUR_IN_MILLISECONDS = 60 * 60 * 1000;
 
 // Cole cada mensagem copiada do Tibia em uma linha.
 const rawKillFeed = `
+
+Mestre da Barganha Dec 11 2026, 03:19:57 CET	Eliminated at Level 844 by Knight Liithus, Mystdeath, Old Xeosnar, Rufus Carlsen, Chinelo de Mae, Lovel, Bepe Imortal, Fuuh Zerah, Ojapah, Quickbelly, Nico Paladinno, Dimmyziinn, Jair Supremo, Mestre da Barganha, Monarca Gran Mestre, Lidera Xolp and Waguinho Riiko.
+esgo the mage Dec 11 2026, 03:06:53 CET	Crushed at Level 559 by Mystdeath, Old Xeosnar, Chinelo de Mae, Bepe Imortal, Fuuh Zerah, Ojapah, Dimmyziinn, Vesgo the mage, Metanic and flimsy lost soul.
+Bom Jours Dec 10 2026, 19:02:10 CET	Slain at Level 273 by Mystdeath, Rufus Carlsen, Bepe Imortal, Rapphazzord, Bom Jours and Smiless.
 Escova Eletrica Dec 10 2026, 05:34:27 CET	Slain at Level 333 by Mystdeath, Escova Eletrica, Bepe Imortal, Duzyn Two and Ojapah.
 Cheid Odio Dec 10 2026, 03:48:31 CET	Slain at Level 460 by Knight Liithus, Mystdeath, Maron Martell, Rapphazzord and Volahar is Back.
 Tempestrus Dec 10 2026, 03:48:18 CET Killed at Level 264 by Bepe Imortal, Menina Of Impera, Rapphazzord and Kamu Lindo.
