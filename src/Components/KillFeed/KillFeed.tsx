@@ -16,7 +16,12 @@ const HOUR_IN_MILLISECONDS = 60 * 60 * 1000;
 
 // Cole cada mensagem copiada do Tibia em uma linha.
 const rawKillFeed = `
-
+Monarca Gran Mestre Dec 12 2026, 06:21:38 CET	Annihilated at Level 1051 by Skon Elvizobeh, Vic Goldekz, Jooris Paladin, Mykakinho, Druid de dano, Rava Eternizah, Patch onk, Aventureiro Medroso, Duzyn Two, Ojapah, Tio Rene Bombasso, Sa Dio One, Killer Watz, Mattzinho, Scyzort, Mestre da Barganha, Lord Smak, Waguinho Riiko, Xi no and monk familiar of Monk Ferobra.
+Kuarox Dec 12 2026, 05:57:43 CET	Crushed at Level 277 by Vic Goldekz, Jooris Paladin, Druid de dano, Patch onk, My Sun Shine, Aventureiro Medroso, Eduardo On Ferobra, Monk Ferobra, Wel Sic, Gansolino Mage, Amithot and Warborn Ricardo.
+Pklizard Dec 12 2026, 05:42:57 CET	Crushed at Level 280 by Vic Goldekz, Jooris Paladin, Tenacious Druid, Patch onk, Aventureiro Medroso, Eduardo On Ferobra, Monk Ferobra, Wel Sic, Gansolino Mage and Warborn Ricardo.
+Kuarox Dec 12 2026, 05:37:22 CET	Crushed at Level 277 by Vic Goldekz, Tenacious Druid, Patch onk, My Sun Shine, Aventureiro Medroso, Eduardo On Ferobra, Monk Ferobra, Wel Sic, Gansolino Mage, Amithot, Bugga Knight and Warborn Ricardo.
+Pklizard Dec 12 2026, 05:26:57 CET	Crushed at Level 280 by Vic Goldekz, Tenacious Druid, Patch onk, Aventureiro Medroso, Monk Ferobra, Wel Sic, Pklizard, Gansolino Mage, Warborn Ricardo and fire elemental of Eduardo On Ferobra.
+Pklizard Dec 12 2026, 05:03:17 CET	Crushed at Level 280 by Vic Goldekz, Aprocura, Jooris Paladin, Tenacious Druid, Chinelo de Mae, Patch onk, Eduardo On Ferobra, Zero Flecha, Hercules Souls, Wel Sic, Mattzinho, Warborn Ricardo and Ig Yo.
 Mestre da Barganha Dec 11 2026, 03:19:57 CET	Eliminated at Level 844 by Knight Liithus, Mystdeath, Old Xeosnar, Rufus Carlsen, Chinelo de Mae, Lovel, Bepe Imortal, Fuuh Zerah, Ojapah, Quickbelly, Nico Paladinno, Dimmyziinn, Jair Supremo, Mestre da Barganha, Monarca Gran Mestre, Lidera Xolp and Waguinho Riiko.
 Vesgo the mage Dec 11 2026, 03:06:53 CET	Crushed at Level 559 by Mystdeath, Old Xeosnar, Chinelo de Mae, Bepe Imortal, Fuuh Zerah, Ojapah, Dimmyziinn, Vesgo the mage, Metanic and flimsy lost soul.
 Bom Jours Dec 10 2026, 19:02:10 CET	Slain at Level 273 by Mystdeath, Rufus Carlsen, Bepe Imortal, Rapphazzord, Bom Jours and Smiless.
