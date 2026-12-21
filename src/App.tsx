@@ -1,13 +1,11 @@
 import './App.css'
 import Header from './Components/Header';
 import OnlineMembers from './Components/OnlineMembers/OnlineMembers'
-import KillFeed from './Components/KillFeed/KillFeed';
 import Window from './Components/Window/Window';
 import { OrderProvider } from './contexts/OrderContext';
+import retropvp2026 from '/retropvp2026.png'
 
 function App() {
-  const showOnlyOnlineMembers =
-    new URLSearchParams(window.location.search).get('view') === 'online-members';
 
   return (
     <OrderProvider>
@@ -18,11 +16,9 @@ function App() {
           <div>
             <OnlineMembers />
           </div>
-          {!showOnlyOnlineMembers && (
             <div>
-              <KillFeed />
+              <img src={retropvp2026} alt="retropvp2026" />
             </div>
-          )}
         </div>
 
         <div className='windowsContainer'>
